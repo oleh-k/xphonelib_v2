@@ -1,0 +1,42 @@
+{
+    "name": "xphonelib_v2",
+    "version": "2.0.2",
+    "description": "Dependency-free LiraX WebSocket and WebRTC phone client",
+    "type": "module",
+    "main": "./src/xphone.js",
+    "exports": {
+        "types": "./src/xphone.d.ts",
+        "import": "./src/xphone.js",
+        "default": "./src/xphone.js"
+    },
+    "browser": "./dist/xphone.js",
+    "files": [
+        "src",
+        "dist"
+    ],
+    "scripts": {
+        "build": "node scripts/build.mjs",
+        "test": "node --test",
+        "check": "npm test && npm run build"
+    },
+    "engines": {
+        "node": ">=20"
+    },
+    "license": "MIT",
+    "types": "./src/xphone.d.ts",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/oleh-k/xphonelib_v2.git"
+    },
+    "bugs": {
+        "url": "https://github.com/oleh-k/xphonelib_v2/issues"
+    },
+    "homepage": "https://github.com/oleh-k/xphonelib_v2#readme",
+    "keywords": [
+        "webrtc",
+        "websocket",
+        "voip",
+        "lirax",
+        "phone"
+    ]
+}

@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+*.log
+xphone-test-log*.json
+*.tgz
+
+# Browser demo is maintained separately from this library.
+/test.html
+/standalone-test.html
+/scripts/serve.mjs
+/test/test-page.test.js
